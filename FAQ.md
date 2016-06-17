@@ -25,7 +25,7 @@ Those are the main functions used to apply a transfer function, where the input 
 #### Why would I need pixels expressed in floating coordinates?
 
 * To have precise results. In many cases remainders of computed transfer functions ignored. Taking them into account may increase the precision in pointing tasks.
-* To have [subpixel](SubPixel) interaction.
+* To have [subpixel](SubPixel-Interaction) interaction.
 
 ---
 
