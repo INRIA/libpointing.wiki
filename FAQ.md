@@ -14,7 +14,7 @@ In order to use a transfer function, you need to create `PointingDevice`, `Displ
 
 #### Can I build my own transfer functions?
 
-[Indeed](Custom-Transfer-Functions)
+[Indeed](Custom-Functions)
 
 #### What do `applyi` and `applyd` output?
 
