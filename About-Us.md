@@ -1,5 +1,3 @@
-# About Us
-
 License and Contacts
 
 ## License
