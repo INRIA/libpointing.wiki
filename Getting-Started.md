@@ -1,6 +1,4 @@
-# Getting Started
-
-Main concepts of **libpointing** toolkit
+# Main concepts of **libpointing** toolkit
 
 ## Introduction to URIs
 
