@@ -1,6 +1,4 @@
-# Bindings
-
-Java, Python and Node.js bindings
+# Java, Python and Node.js bindings
 
 One can use libpointing from higher level languages with almost the same interface and performance. Classes have the same names and use URIs to describe the behavior of their objects.
 
