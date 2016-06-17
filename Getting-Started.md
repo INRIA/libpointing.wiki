@@ -158,4 +158,4 @@ In URIs for system transfer functions (`osx:`, `windows:`, `xorg:` or `system:`)
 
 #### **Custom transfer functions**
 
-Tune your [own transfer function](custom.md) or build it from scratch.
+Tune your [own transfer function](Custom-Transfer-Functions) or build it from scratch.
