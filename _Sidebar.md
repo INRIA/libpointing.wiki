@@ -6,6 +6,7 @@
   * [Java](Java)
   * [Python](Python)
 * [SubPixel Interaction](SubPixel)
+* [Custom Transfer Function](Custom)
 * [Echomouse](Echomouse)
 * [FAQ](FAQ)
 * [Why](Why)
