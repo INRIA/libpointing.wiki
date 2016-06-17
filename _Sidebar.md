@@ -10,6 +10,6 @@
 ##### [SubPixel Interaction](SubPixel-Interaction)
 ##### [Custom Functions](Custom-Functions)
 ##### [Echomouse](Echomouse)
-##### [FAQ](FAQ)
+##### [F.A.Q.](FAQ)
 ##### [Why](Why)
 ##### [About Us](About)
