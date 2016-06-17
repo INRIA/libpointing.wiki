@@ -1,32 +1,20 @@
-# FAQ
-
 Frequently asked questions
-
----
 
 #### What is the main purpose of libpointing?
 
 Libpointing is a cross-platform library, the main purpose of which is to work with pointing transfer functions.
 
----
-
 #### What is a pointing transfer function?
 
 Simply put, it is the relationship between speed of a mouse and the display cursor.
-
----
 
 #### So, how to use a transfer function?
 
 In order to use a transfer function, you need to create `PointingDevice`, `DisplayDevice` and relate them calling `TransferFunction::create(URI, input, output)`. The best place to apply a transfer function is inside the Pointing callback function (when there is a message from the input device). Thus, call `applyi` or `applyd` inside the pointing callback function.
 
----
-
 #### Can I build my own transfer functions?
 
 [Indeed](Custom)
-
----
 
 #### What do `applyi` and `applyd` output?
 
@@ -37,7 +25,7 @@ Those are the main functions used to apply a transfer function, where the input 
 #### Why would I need pixels expressed in floating coordinates?
 
 * To have precise results. In many cases remainders of computed transfer functions ignored. Taking them into account may increase the precision in pointing tasks.
-* To have [subpixel](Subpixel) interaction.
+* To have [subpixel](SubPixel) interaction.
 
 ---
 
