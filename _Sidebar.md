@@ -1,5 +1,11 @@
-* [User Guide](Custom)
+* [Installation](Installation)
+* [Getting Started](Getting-Started)
+* [Examples](Examples)
 * Bindings
-  * Node.js
-  * Java
-* Echomouse
+  * [Node.js](Node.js)
+  * [Java](Java)
+  * [Python](Python)
+* [Echomouse](Echomouse)
+* [FAQ](FAQ)
+* [Why](Why)
+* [About Us](About)
