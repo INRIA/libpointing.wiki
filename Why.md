@@ -1,14 +1,10 @@
 Why to study transfer functions?
 
----
-
 ## What is a pointing transfer function?
 
 <img src="http://libpointing.org/img/default-functions.png" alt="Default transfer functions" style="width: 60%;"/>
 
 A pointing transfer function is the relationship between movements in pointing space and display space. Transfer functions are the only pointing facilitation technique actually used in modern graphical interfaces involving the indirect control of an on-screen cursor. In the case of simple linear relations, the term CD gain is commonly used to refer to the scale factor between the two spaces, e.g. `CDgain = Vdisplay/Vcontrol`
-
----
 
 ## What can we do with them?
 
@@ -20,8 +16,6 @@ Pointing transfer functions can be considered as low-level and general-purpose m
 1. We wanted to support comparisons between the replicated functions and other ones.
 
 Ideally, the design of transfer functions may be improved towards the transfer function which takes into account device information and human capabilities, thus producing better performance in pointing tasks.
-
----
 
 ## Currently used transfer functions
 
@@ -54,5 +48,3 @@ For each of the **Pointer acceleration**s we obtained transfer functions:
 <img src="http://libpointing.org/img/logitech-medium.png" alt="Set Point transfer functions" style="width: 60%;"/>
 
 <img src="http://libpointing.org/img/logitech-high.png" alt="Set Point transfer functions" style="width: 60%;"/>
-
----
