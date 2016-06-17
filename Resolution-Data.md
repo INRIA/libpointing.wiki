@@ -1,5 +1,3 @@
-# Resolution data
-
 Display resolution and mouse sensitivity
 
 ## Resolution, pixel density and size of commercial displays
