@@ -17,7 +17,7 @@ The library
 * replicates as faithfully as possible the transfer functions used by **Microsoft Windows**, **Apple OS X** and **Xorg** (the X.Org Foundation server).
 * running on these three platforms, it makes it possible to compare the replicated functions to the genuine ones as well as custom ones.
 * provides the functionality to use existing transfer functions, custom ones or even build your [own](user-guide/Custom) functions.
-* supports [subpixel](subpixel.md) interaction.
+* supports [subpixel](SubPixel-Interaction) interaction.
 * Java, Python, Node.js [bindings](Bindings) are available.
 
 ## Minimalistic example
