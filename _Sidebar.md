@@ -13,4 +13,5 @@
 ##### [FAQ](FAQ)
 ##### [Why](Why)
 ##### [Resolution Data](Resolution-Data)
+##### [Publication](Publications)
 ##### [About Us](About)
