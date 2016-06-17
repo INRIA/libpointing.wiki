@@ -1,7 +1,5 @@
 Choose the level of precision you need.
 
----
-
 The high sensitivity of current input devices can be harnessed to enable precise direct manipulation “in between” pixels, called subpixel interaction.
 
 ## Why pixels are not enough?
