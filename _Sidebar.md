@@ -12,4 +12,5 @@
 ##### [Echomouse](Echomouse)
 ##### [FAQ](FAQ)
 ##### [Why](Why)
+##### [Resolution Data](Resolution-Data)
 ##### [About Us](About)
