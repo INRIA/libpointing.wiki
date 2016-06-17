@@ -8,7 +8,7 @@
 * [Python](Python)
 
 ##### [SubPixel Interaction](SubPixel-Interaction)
-##### [Custom Transfer Functions](Custom-Transfer-Functions)
+##### [Custom Functions](Custom-Functions)
 ##### [Echomouse](Echomouse)
 ##### [FAQ](FAQ)
 ##### [Why](Why)
