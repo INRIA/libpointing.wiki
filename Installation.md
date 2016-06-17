@@ -34,7 +34,7 @@ In addition, you can download and install the latest release on [Github releases
 
 ## Building from sources
 
-The full (Qt) project with additional subprojects now is available on [github](https://github.com/INRIA/libpointing). The repo also includes example applications, bindings, etc and transfer functions built with Echomouse. The only transfer functions that are not included in the source files are Os X and Windows transfer functions. They are available in compiled versions of the library.
+This repo also includes example applications, bindings, etc and transfer functions built with Echomouse.
 
 #### On Mac OS or Linux
 
