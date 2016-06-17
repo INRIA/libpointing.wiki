@@ -5,6 +5,7 @@
   * [Node.js](Node.js)
   * [Java](Java)
   * [Python](Python)
+* [SubPixel Interaction](SubPixel)
 * [Echomouse](Echomouse)
 * [FAQ](FAQ)
 * [Why](Why)
