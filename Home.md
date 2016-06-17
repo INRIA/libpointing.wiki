@@ -16,7 +16,7 @@ The library
 * allows to bypass the system's transfer functions to receive raw asynchronous events from one or more pointing devices.
 * replicates as faithfully as possible the transfer functions used by **Microsoft Windows**, **Apple OS X** and **Xorg** (the X.Org Foundation server).
 * running on these three platforms, it makes it possible to compare the replicated functions to the genuine ones as well as custom ones.
-* provides the functionality to use existing transfer functions, custom ones or even build your [own](user-guide/Custom-Functions) functions.
+* provides the functionality to use existing transfer functions, custom ones or even build your [own](Custom-Functions) functions.
 * supports [subpixel](SubPixel-Interaction) interaction.
 * Java, Python, Node.js [bindings](Bindings) are available.
 
