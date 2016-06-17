@@ -34,7 +34,7 @@ From the obtained results we can approximate a transfer function of any system. 
 * Correlation between `dx` and `dy`. Since, the transfer functions are computed for a single direction, when there are 2D motions, the gain of the transfer function may take into account only the biggest, or a combination of the two. In many cases, the gain is applied to the norm of the displacements (`dd = sqrt(dx^2 + dy^2)`).
 * Rounding of the gains
 
-Since using Echomouse we approximate the transfer functions and make assumptions, there are small errors, but they are negligible, the overall shape of the transfer function is always perceptible. In **libpointing**, [Logitech](user-guide/why.md) transfer functions, and latest Mac OS X transfer functions are obtained by EchoMouse.
+Since using Echomouse we approximate the transfer functions and make assumptions, there are small errors, but they are negligible, the overall shape of the transfer function is always perceptible. In **libpointing**, [Logitech](Why) transfer functions, and latest Mac OS X transfer functions are obtained by EchoMouse.
 
 ## Integration with libpointing
 
