@@ -66,10 +66,10 @@ Based on a Microchip PIC (18LF14K50), it includes two switches and two LEDs for 
 
 Reports are sent to EchoMouse using [HID API](http://www.signal11.us/oss/hidapi/) which was modified to work on Windows. The PIC18LF14K50 can be programmed using the followings programmers: MPLAB PM3, MPLAB REAL ICE, MPLAB ICD 2, MPLAB ICD 3, PICKIT 2, PICkit 3.
 
-<a href="http://libpointing.org/img/EchoMouseSchematic.png"><img class="link" style="width: 60%" src="http://libpointing.orgimg/EchoMouseSchematic.png" alt="EchoMouse Schematic"></a>
-<a href="http://libpointing.orgimg/EchoMouseInside.jpg"><img class="link" style="width: 60%" src="http://libpointing.orgimg/EchoMouseInside.jpg" alt="EchoMouse inside"></a>
-<a href="http://libpointing.orgimg/EchoMouseOutside1.jpg"><img class="link" style="width: 60%" src="http://libpointing.orgimg/EchoMouseOutside1.jpg" alt="EchoMouse leds side"></a>
-<a href="http://libpointing.orgimg/EchoMouseOutside2.jpg"><img class="link" style="width: 60%" src="http://libpointing.orgimg/EchoMouseOutside2.jpg" alt="EchoMouse pickit pins side"></a>
+<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseSchematic.png" alt="EchoMouse Schematic">
+<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseInside.jpg" alt="EchoMouse inside">
+<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseOutside1.jpg" alt="EchoMouse leds side">
+<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseOutside2.jpg" alt="EchoMouse pickit pins side">
 
 #### Author
 
