@@ -1,4 +1,4 @@
-* User Guide
+* [User Guide](Custom)
 * Bindings
   * Node.js
   * Java
