@@ -2,8 +2,6 @@
 
 An open-source cross-platform library to get raw events from pointing devices and master transfer functions.
 
----
-
 ## Overview
 
 Libpointing is an open-source cross-platform library that provides direct access to HID pointing devices and supports the design of pointing transfer functions.
@@ -21,8 +19,6 @@ The library
 * provides the functionality to use existing transfer functions, custom ones or even build your [own](user-guide/Custom) functions.
 * supports [subpixel](subpixel.md) interaction.
 * Java, Python, Node.js [bindings](Bindings) are available.
-
----
 
 ## Minimalistic example
 
