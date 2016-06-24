@@ -80,6 +80,25 @@ The list of pointing devices can be seen using `PointingDeviceManager` class. It
         delete device;
     }
 
+To detect plug-in and plug-out of pointing devices add `DeviceUpdateCallback` as follows:
+
+    void updateCallback(void *context, const PointingDeviceDescriptor &desc, bool wasAdded)
+    {
+        if (wasAdded)
+            std::cout << "New device was added" << std::endl;
+        else
+            std::cout << "Device was removed" << std::end;
+
+        std::cout << "Device URI: " << desc.devURI
+                  << " vendor: " << desc.vendor
+                  << " product: " << desc.product << std::endl;
+    }
+
+    ...
+
+    // Somewhere in your code:
+    manager->addDeviceUpdateCallback(updateCallback, anyContext);
+
 #### PointingDevice URI query parameters
 
 Parameters  | osx | linux | windows | description                                 | default |
