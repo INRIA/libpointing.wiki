@@ -13,6 +13,8 @@ The first two methods are covered in this page. The third one can be used in cas
 
 The transfer function which uses a given table to produce output values and interpolates for missing values. URI to use it: `interp:/dirname?f=acc&normalize=false`, where `dirname` is the path to the directory which contains data, `f` defines the acceleration setting to use, `normalize` defines whether input and output device resolutions should be taken into account while computing a transfer function.
 
+If you want to interpolate defined points in **velocity-velocity** space, you can specify `space=vv` in the query of the input device URI. If this argument is not given, it is implicitly initialized with `space=vg` (interpolation is done in **velocity-gain** space).
+
 ### naive
 
 Naive constant CD gain, i.e. **pixels = gain * mickeys**. Example URI: `naive:?cdgain=1`
