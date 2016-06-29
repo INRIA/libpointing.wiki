@@ -18,7 +18,7 @@ The library
 * running on these three platforms, it makes it possible to compare the replicated functions to the genuine ones as well as custom ones.
 * provides the functionality to use existing transfer functions, custom ones or even build your [own](Custom-Functions) functions.
 * supports [subpixel](SubPixel-Interaction) interaction.
-* Java, Python, Node.js [bindings](Bindings) are available.
+* [Java](Java), [Python](Python), [Node.js](Javascript-Bindings) bindings are available.
 
 ## Minimalistic example
 
