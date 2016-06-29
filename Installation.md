@@ -48,4 +48,4 @@ Note, if you are using QtCreator, deselect **Shadow build** to avoid linking pro
 
 ## Install libpointing with npm
 
-Visit this [page](Node.js).
+Visit this [page](Javascript-Bindings).
