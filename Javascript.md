@@ -80,7 +80,6 @@ List of properties:
 * subPixeling
 * cardinality
 * widgetSize
-* cardinality
 * humanResolution
 
 Note that in Node.js version of libpointing all transfer functions support **subpixeling** and the **uri** property returns the original transfer function URI.
