@@ -2,7 +2,7 @@ Javascript APIs for libpointing
 
 ## Getting Started
 
-Node.js became very popular. So we developed the libpointing bindings with almost all the functionality of the native library. To start programming quickly, you need to run:
+We developed the libpointing bindings with almost all the functionality of the native library. To start programming quickly, you need to run:
 
 	npm install libpointing
 
