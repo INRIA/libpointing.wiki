@@ -3,7 +3,7 @@
 ##### [Getting Started](Getting-Started)
 ##### [Examples](Examples)
 ##### Bindings
-* [Javascrpit](Javascript-Bindings)
+* [Javascript](Javascript-Bindings)
 * [Java](Java)
 * [Python](Python)
 
