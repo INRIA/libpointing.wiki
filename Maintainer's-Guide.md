@@ -23,6 +23,7 @@ Currently, the repository is configured to compile the project on all 3 platform
 
 ## Continuous Deployment
 To deploy libpointing:
+
 1. Change the version in [pointing/pointing.h](https://github.com/INRIA/libpointing/blob/master/pointing/pointing.h) file.
 1. Commit and push.
 1. Create a new tag with `git tag -a v{major.minor.release} -m "Short release description"`.
@@ -40,5 +41,6 @@ Travis builds and tests the project using `qmake && make check -s`. Then [this s
 [This script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/update_brew_port) is used to build libpointing without qmake, to create a tarball and output Release files.
 
 #### Homebrew
+
 
 #### Macports
