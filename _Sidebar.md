@@ -13,5 +13,6 @@
 ##### [FAQ](FAQ)
 ##### [Why](Why)
 ##### [Resolution Data](Resolution-Data)
+##### [Doxygen Documentation](http://libpointing.org/doxygen_doc/)
 ##### [Publications](Publications)
 ##### [About Us](About)
