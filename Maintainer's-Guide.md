@@ -41,6 +41,8 @@ Travis builds and tests the project using `qmake && make check -s`. Then [this s
 [This script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/update_brew_port) is used to build libpointing without qmake, to create a tarball and output Release files.
 
 #### Homebrew
-
+Normally, Travis CI should build, update version and commit changes to [INRIA/libpointing-homebrew](https://github.com/INRIA/libpointing-homebrew). All you need to do is to create a pull request and describe the changes. Here is the detailed description of what is done by Travis:
+* New version of libpointing is built and a corresponding tarball is created.
+* [INRIA/libpointing-homebrew](https://github.com/INRIA/libpointing-homebrew) is cloned and a new branch named libpointing is created each time and changes (version number and checksum) are committed and pushed to origin/libpointing.
 
 #### Macports
