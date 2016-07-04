@@ -14,5 +14,6 @@
 ##### [Why](Why)
 ##### [Resolution Data](Resolution-Data)
 ##### [Doxygen Documentation](http://libpointing.org/doxygen_doc/)
+##### [Maintainer's Guide](https://github.com/INRIA/libpointing/wiki/Maintainer's-Guide)
 ##### [Publications](Publications)
 ##### [About Us](About)
