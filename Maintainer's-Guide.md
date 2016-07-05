@@ -46,3 +46,4 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 * [INRIA/libpointing-homebrew](https://github.com/INRIA/libpointing-homebrew) is cloned and a new branch named libpointing is created each time and changes (version number and checksum) are committed and pushed to origin/libpointing.
 
 #### Macports
+[Portfile](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/macports/devel/libpointing/Portfile) is released to Github Releases. What you need to do is to open a [ticket](https://trac.macports.org) and submit it.
