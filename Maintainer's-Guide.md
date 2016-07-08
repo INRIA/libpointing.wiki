@@ -47,3 +47,16 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 
 #### Macports
 [Portfile](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/macports/devel/libpointing/Portfile) is released to Github Releases. What you need to do is to open a [ticket](https://trac.macports.org) and submit it.
+
+## NPM
+
+### libpointing
+In order to release a new version of the npm package [libpointing](https://www.npmjs.com/package/libpointing) one needs to:
+* Login with **libpointing** user with `npm login`.
+* Modify [package.json](https://github.com/INRIA/libpointing/blob/master/bindings/Node/libpointing/package.json).
+* Run `npm publish`.
+
+This will publish the latest version.
+
+### pointingserver
+Publishing is done in the same way as for **libpointing** npm package.
