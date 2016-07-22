@@ -14,21 +14,27 @@ Then you can `var pointing = require('libpointing')` and start using it.
 
 Creating a pointing device:
 
-	var input = pointing.PointingDevice("any:"); // Any device URI
+```Javascript
+var input = pointing.PointingDevice("any:"); // Any device URI
+```
 
 Start receiving HID events from a device:
 
-	input.setPointingCallback(function(timestamp, dx, dy, buttons) {
-		console.log(timestamp, dx, dy, buttons);
-	});
+```Javascript
+input.setPointingCallback(function(timestamp, dx, dy, buttons) {
+	console.log(timestamp, dx, dy, buttons);
+});
+```
 
 Hot-plugging callback for input devices:
 
-	var manager = pointing.PointingDeviceManager().addDeviceUpdateCallback(
-		function(deviceDescriptor, wasAdded) {
-			console.log(deviceDescriptor, wasAdded);
-		}
-	);
+```Javascript
+var manager = pointing.PointingDeviceManager().addDeviceUpdateCallback(
+	function(deviceDescriptor, wasAdded) {
+		console.log(deviceDescriptor, wasAdded);
+	}
+);
+```
 
 `manager.deviceList` will return all the pointing devices.
 
@@ -47,7 +53,9 @@ You can access the following properties of a `PointingDevice`:
 
 Creating a display device:
 
-	var output = pointing.DisplayDevice("any:");
+```Javascript
+var output = pointing.DisplayDevice("any:");
+```
 
 You can access the following properties of a `DisplayDevice`:
 
@@ -63,7 +71,9 @@ You can access the following properties of a `DisplayDevice`:
 
 Creating a transfer function:
 
-	var tFunc = pointing.TransferFunction("any:", input, output);
+```Javascript
+var tFunc = pointing.TransferFunction("any:", input, output);
+```
 
 List of available methods:
 
@@ -86,18 +96,23 @@ Note that in Node.js version of libpointing all transfer functions support **sub
 
 Applying a transfer function to the input:
 
-	input.setPointingCallback(function(timestamp, dx, dy, buttons) {
-		var pixels = tFunc.applyd(dx, dy, timestamp);
-		console.log(pixels.dx, pixels.dy);
-	});
+```Javascript
+input.setPointingCallback(function(timestamp, dx, dy, buttons) {
+	var pixels = tFunc.applyd(dx, dy, timestamp);
+	console.log(pixels.dx, pixels.dy);
+});
+```
 
 ### System pointer acceleration
 
 You can set and get the acceleration profile of your system as follows:
 
-	var spa = pointing.SystemPointerAcceleration();
-	var acc = spa.get(); // To get the acceleration object
-	spa.set(acc); // To set the object
+```Javascript
+var spa = pointing.SystemPointerAcceleration();
+var acc = spa.get(); // To get the acceleration object
+spa.set(acc); // To set the object
+});
+```
 
 Note that, the acceleration object varies depending on the current OS:
 
@@ -149,27 +164,29 @@ All APIs are the same for the client-part, unless otherwise noted. So, discover 
 
 The main difference is in the way transfer functions are applied. Since we do not want to send the input data back and forth all the time HID events are received, transfer functions should be applied on the server-part. So, `applyTransferFunction(tFunc, floatingValues)` was added. Here is an example:
 
-	var input = new pointing.PointingDevice("any:?vendor=0x46d");
-	var output = new pointing.DisplayDevice("any:");
-	var tFunc = new pointing.TransferFunction("system:", input, output);
-	input.applyTransferFunction(tFunc, true);
+```Javascript
+var input = new pointing.PointingDevice("any:?vendor=0x46d");
+var output = new pointing.DisplayDevice("any:");
+var tFunc = new pointing.TransferFunction("system:", input, output);
+input.applyTransferFunction(tFunc, true);
 
-	input.setPointingCallback(function(timestamp, dx, dy, buttons) {
-		// Here, dx and dy are already values on which the transfer
-		// was applied
-		console.log(timestamp, dx, dy, buttons);
-	});
-
-	tFunc.setSubPixeling(true).setCardinalitySize(10000, 300);
+input.setPointingCallback(function(timestamp, dx, dy, buttons) {
+	// Here, dx and dy are already values on which the transfer
+	// was applied
+	console.log(timestamp, dx, dy, buttons);
+});
+tFunc.setSubPixeling(true).setCardinalitySize(10000, 300);
+```
 
 #### Ready callbacks
 
 Also, since we don't want to block the execution, callback are used more often. When `PointingDevice`, `DisplayDevice`, `TransferFunction` objects are instantiated, the request to create the corresponding object on the server-part is sent. When the properties of the object become available **ready callback** is called. Example:
-
-	var input = new pointing.PointingDevice('any:?');
-	input.ready(function() {
-		console.log(input); // The properties are available
-	});
+```Javascript
+var input = new pointing.PointingDevice('any:?');
+input.ready(function() {
+	console.log(input); // The properties are available
+});
+```
 
 #### Checking the server
 
@@ -178,7 +195,8 @@ You can test whether the server is running by checking the **pointing.pointingIs
 #### Position of the cursor
 
 Another difference is that getting the position of the mouse cursor is asynchronous (and yes.., everything is asynchronous):
-
-	pointing.cursor.getPosition(function(x, y) {
-		console.log(x, y);
-	});
+```Javascript
+pointing.cursor.getPosition(function(x, y) {
+	console.log(x, y);
+});
+```
