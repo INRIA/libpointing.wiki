@@ -44,19 +44,20 @@ Using Echomouse we can construct a table containing one-to-one correspondance of
 
 Here is the code which receives the messages from serial port and sends the command to move the Mouse:
 
-	int incomingByte = 0;   // for incoming serial data
+```C++
+int incomingByte = 0;   // for incoming serial data
 
-	void setup() {
-        Serial.begin(57600); // The speed of the serial device
-        Mouse.begin();       // Initialize mouse
-	}
+void setup() {
+    Serial.begin(57600); // The speed of the serial device
+    Mouse.begin();       // Initialize mouse
+}
 
-	void loop() {
-        if (Serial.available() > 0) { // If there are incoming bytes
-            incomingByte = Serial.read();
-            Mouse.move(incomingByte, 0); // Move mouse in x-direction
-        }
-	}
+void loop() {
+    if (Serial.available() > 0) { // If there are incoming bytes
+        incomingByte = Serial.read();
+        Mouse.move(incomingByte, 0); // Move mouse in x-direction
+    }
+}
 
 So, all you need to do is to send the displacement values by serial port.
 
