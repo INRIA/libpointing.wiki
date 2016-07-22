@@ -10,36 +10,44 @@ Once you compiled the bindings, you can `import pylibpointing` and start using i
 
 Or import main classes:
 
-    from pylibpointing import PointingDevice, DisplayDevice, TransferFunction
-    from pylibpointing import PointingDeviceManager, PointingDeviceDescriptor
+```Python
+from pylibpointing import PointingDevice, DisplayDevice, TransferFunction
+from pylibpointing import PointingDeviceManager, PointingDeviceDescriptor
+```
 
 ### Working with input
 
 Creating a pointing device:
 
-    input = PointingDevice("any:?debugLevel=1") # Any input URI
+```
+input = PointingDevice("any:?debugLevel=1") # Any input URI
+```
 
 Start receiving HID events from a device:
+```Python
+def cb_fct(timestamp, dx, dy, button):
+    print(dx, dy, timestamp, button)
 
-    def cb_fct(timestamp, dx, dy, button):
-        print(dx, dy, timestamp, button)
-
-    input.setCallback(cd_fct)
+input.setCallback(cd_fct)
+```
 
 Hot-plugging callback for input devices:
 
-    def cb_man(desc, wasAdded):
-        print desc
-        print "was added" if wasAdded else "was removed"
+```Python
+def cb_man(desc, wasAdded):
+    print desc
+    print "was added" if wasAdded else "was removed"
 
-    pm = PointingDeviceManager()
-    pm.addDeviceUpdateCallback(cb_man)
+pm = PointingDeviceManager()
+pm.addDeviceUpdateCallback(cb_man)
+```
 
 Enumerating PointingDeviceDescriptors:
 
-    for desc in pm:
-        print desc
-
+```Python
+for desc in pm:
+    print desc
+```
 You can access the following properties of a `PointingDevice`:
 
 * uri
@@ -54,7 +62,9 @@ You can access the following properties of a `PointingDevice`:
 
 Creating a display device:
 
-	output = DisplayDevice("any:");
+```Python
+output = DisplayDevice("any:");
+```
 
 You can access the following properties of a `DisplayDevice`:
 
@@ -70,7 +80,9 @@ You can access the following properties of a `DisplayDevice`:
 
 Creating a transfer function:
 
-	tfunc = TransferFunction("any:", input, output);
+```Python
+tfunc = TransferFunction("any:", input, output);
+```
 
 List of available methods:
 
@@ -93,8 +105,10 @@ Note that in Python version of libpointing all transfer functions support **subp
 
 Applying a transfer function to the input:
 
-    def cb_fct(timestamp, dx, dy, button):
-        rx,ry = tfunc.applyd(dx, dy, timestamp)
-        print("%s: %d %d %d -> %.2f %.2f"%(str(timestamp), dx, dy, button, rx, ry ))
+```Python
+def cb_fct(timestamp, dx, dy, button):
+    rx,ry = tfunc.applyd(dx, dy, timestamp)
+    print("%s: %d %d %d -> %.2f %.2f"%(str(timestamp), dx, dy, button, rx, ry ))
 
-    input.setCallback(cb_fct)
+input.setCallback(cb_fct)
+```
