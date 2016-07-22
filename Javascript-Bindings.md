@@ -110,7 +110,7 @@ You can set and get the acceleration profile of your system as follows:
 ```Javascript
 var spa = pointing.SystemPointerAcceleration();
 var acc = spa.get(); // To get the acceleration object
-spa.set(acc); // To set the object
+    spa.set(acc); // To set the object
 });
 ```
 
