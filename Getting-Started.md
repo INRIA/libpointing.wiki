@@ -5,7 +5,9 @@ Main concepts of **libpointing** toolkit
 A **U**niform **R**esource **I**dentifier (**URI**) is a string of characters used to identify a name of a resource. In **libpointing** objects of the principal classes are created using URIs. For example, in order to specify a transfer function, the `create` method of the the `TransferFunction` class is used.
 The `TransferFunction` class initializes a platform-specific subclass with the provided URI:
 
-	TransferFunction *tf = TransferFunction::create("osx:mouse?setting=0.6875", pointingDevice, displayDevice);
+```C++
+TransferFunction *tf = TransferFunction::create("osx:mouse?setting=0.6875", pointingDevice, displayDevice);
+```
 
 In this case for the specified `pointingDevice` and `dispayDevice`, the transfer function corresponding to OS X system will be instantiated with the acceleration *setting=0.6875*.
 
@@ -57,7 +59,9 @@ Note: If you specified `any:` and there are no reports coming from your device w
 
 By default, `getURI(expanded)` returns platform-specific URI for pointing devices. However, the same device can be used on any of the platforms with the URI specifying vendor and product identifiers. To specify this and obtain cross-platform URI, `crossplatform` option must be set to true in `getURI(expanded, crossplatform)`. For example the line:
 
-    URI uri = input->getURI(false, true); // expanded=false and crossplatform=true
+```C++
+URI uri = input->getURI(false, true); // expanded=false and crossplatform=true
+```
 
 may return URI with a string like that: `any:?vendor=0x46d&product=0xc52b` which corresponds to the Logitech Optical Mouse (M325). Now, you can work with the same device specifying this URI.
 
@@ -69,36 +73,39 @@ The toolkit also includes two pseudo-device subclasses for debugging and testing
 
 The list of pointing devices can be seen using `PointingDeviceManager` class. It provides the name of a device and unique URI that can be used to obtain an object of PointingDevice.
 
-	PointingDeviceManager *manager = PointingDeviceManager::get();
-	for (PointingDescriptorIterator it = manager->begin(); it != manager->end(); it++)
-    {
-        PointingDeviceDescriptor desc = *it;
-        std::cout << "Device name: " << desc.name << std::endl;
-        PointingDevice *device = PointingDevice::create(desc.devURI);
-        // Work with device ...
-        // ...
-        delete device;
-    }
+```C++
+PointingDeviceManager *manager = PointingDeviceManager::get();
+for (PointingDescriptorIterator it = manager->begin(); it != manager->end(); it++)
+{
+    PointingDeviceDescriptor desc = *it;
+    std::cout << "Device name: " << desc.name << std::endl;
+    PointingDevice *device = PointingDevice::create(desc.devURI);
+    // Work with device ...
+    // ...
+    delete device;
+}
+```
 
 To detect plug-in and plug-out of pointing devices add `DeviceUpdateCallback` as follows:
 
-    void updateCallback(void *context, const PointingDeviceDescriptor &desc, bool wasAdded)
-    {
-        if (wasAdded)
-            std::cout << "New device was added" << std::endl;
-        else
-            std::cout << "Device was removed" << std::end;
+```C++
+void updateCallback(void *context, const PointingDeviceDescriptor &desc, bool wasAdded)
+{
+    if (wasAdded)
+        std::cout << "New device was added" << std::endl;
+    else
+        std::cout << "Device was removed" << std::end;
 
-        std::cout << "Device URI: " << desc.devURI
-                  << " vendor: " << desc.vendor
-                  << " product: " << desc.product << std::endl;
-    }
+    std::cout << "Device URI: " << desc.devURI
+              << " vendor: " << desc.vendor
+              << " product: " << desc.product << std::endl;
+}
 
-    ...
+// ...
 
-    // Somewhere in your code:
-    manager->addDeviceUpdateCallback(updateCallback, anyContext);
-
+// Somewhere in your code:
+manager->addDeviceUpdateCallback(updateCallback, anyContext);
+```
 #### PointingDevice URI query parameters
 
 Parameters  | osx | linux | windows | description                                 | default |
