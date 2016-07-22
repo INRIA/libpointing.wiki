@@ -58,6 +58,7 @@ void loop() {
         Mouse.move(incomingByte, 0); // Move mouse in x-direction
     }
 }
+```
 
 So, all you need to do is to send the displacement values by serial port.
 
