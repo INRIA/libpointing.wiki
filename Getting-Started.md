@@ -155,6 +155,8 @@ Mac OS X transfer function which uses the named hard-wired table or the one load
 
 ![Mac OS X acceleration](http://libpointing.org/img/mac-acceleration.png)
 
+Possible settings of the acceleration slider: [0, 0.125, 0.3125, 0.5, 0.6875, 0.875, 1, 1.5, 2, 2.5, 3]
+
 #### **windows**
 
 URI to use it: `windows:?slider=0&epp=true`.
