@@ -1,6 +1,6 @@
 ### Setup
 
-In order to use Java bindings, one needs to include libpointing.jar into the project and indicate the native `libpointing`-library. For Mac and Linux libpointing.jar is installed into `/usr/local/lib`.
+In order to use Java bindings, one needs to include libpointing.jar into the project and indicate the native `libpointing`-library.
 
 #### Eclipse example for Mac OS X
 
