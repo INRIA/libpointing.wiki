@@ -26,7 +26,7 @@ To deploy libpointing:
 
 1. Change the version in [pointing/pointing.h](https://github.com/INRIA/libpointing/blob/master/pointing/pointing.h) file.
 1. Commit and push.
-1. Create a new tag with `git tag -a v{major.minor.release} -m "Short release description"`.
+1. Create a new tag with `git tag -a v{major.minor.release} -m "Short release description"` (remove {}).
 1. Push this tag with `git push --tag`.
 
 Travis and Appveyor are configured to deploy automatically when a tag is provided. It may take some time to build and deploy all the files to Github Releases.
