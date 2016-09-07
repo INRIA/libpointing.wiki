@@ -48,6 +48,10 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 #### Macports
 [Portfile](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/macports/devel/libpointing/Portfile) is released to Github Releases. What you need to do is to open a [ticket](https://trac.macports.org) and submit it.
 
+## Documentation
+
+Please use this wiki for documentation. In addition, libpointing maintainers can generate Doxygen documentation using the web-site private repository.
+
 ## NPM
 
 ### libpointing
