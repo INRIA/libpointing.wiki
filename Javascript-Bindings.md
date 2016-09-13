@@ -139,7 +139,7 @@ You can check out the list of demos once `pointingserver` is installed:
 * [Web-demo](http://libpointing.org/demos/web-demo/) - Simple web-example, where you can test multiple mice with different transfer functions.
 * [Pong](http://libpointing.org/demos/pong/) - Single or double player pong.
 * [Lagmeter](http://mjolnir.lille.inria.fr/turbotouch/lagmeter/demo/) - Lagmeter to measure the latencies for your mouse.
-* [SubPixel Demo](http://libpointing.org/demos/player/) - SubPixel Player with a custom slider to demonstrate [SubPixel Interaction](https://github.com/INRIA/libpointing/wiki/SubPixel-Interaction)
+* [SubPixel Demo](http://libpointing.org/demos/player/) - SubPixel Player with a custom slider to demonstrate [SubPixel Interaction](https://github.com/INRIA/libpointing/wiki/SubPixel-Interaction).
 
 ### Local Pointing Server
 
