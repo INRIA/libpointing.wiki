@@ -50,7 +50,7 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 
 ## Documentation
 
-Please use this wiki for documentation. In addition, libpointing maintainers can generate Doxygen documentation using the web-site private repository.
+Please use this wiki for documentation. In addition, on each release the [Doxygen](http://inria.github.io/libpointing/doc/) documentation will be updated by Travis CI. [GH-pages branch](https://github.com/INRIA/libpointing/tree/gh-pages) is used to deploy the web-site.
 
 ## NPM
 
