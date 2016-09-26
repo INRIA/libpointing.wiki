@@ -68,10 +68,10 @@ Based on a Microchip PIC (18LF14K50), it includes two switches and two LEDs for 
 
 Reports are sent to EchoMouse using [HID API](http://www.signal11.us/oss/hidapi/) which was modified to work on Windows. The PIC18LF14K50 can be programmed using the followings programmers: MPLAB PM3, MPLAB REAL ICE, MPLAB ICD 2, MPLAB ICD 3, PICKIT 2, PICkit 3.
 
-<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseSchematic.png" alt="EchoMouse Schematic">
-<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseInside.jpg" alt="EchoMouse inside">
-<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseOutside1.jpg" alt="EchoMouse leds side">
-<img class="link" style="width: 60%" src="http://libpointing.org/img/EchoMouseOutside2.jpg" alt="EchoMouse pickit pins side">
+<img class="link" style="width: 60%" src="http://inria.github.io/libpointing/img/EchoMouseSchematic.png" alt="EchoMouse Schematic">
+<img class="link" style="width: 60%" src="http://inria.github.io/libpointing/img/EchoMouseInside.jpg" alt="EchoMouse inside">
+<img class="link" style="width: 60%" src="http://inria.github.io/libpointing/img/EchoMouseOutside1.jpg" alt="EchoMouse leds side">
+<img class="link" style="width: 60%" src="http://inria.github.io/libpointing/img/EchoMouseOutside2.jpg" alt="EchoMouse pickit pins side">
 
 #### Author
 
@@ -82,4 +82,4 @@ Reports are sent to EchoMouse using [HID API](http://www.signal11.us/oss/hidapi/
 Most of the code is adapted from Microchip examples + additional code coming from [Jan Axelson](http://www.lvr.com/hidpage.htm) for feature reports. It is provided as is.
 
 #### Download
-The EchoMouse firmware source code and the source code to communicate with the device on OS X, Linux and Windows is available for download: [EchoMouse.zip](http://libpointing.org/old/echomouse/EchoMouse.zip), version 0.9
+The EchoMouse firmware source code and the source code to communicate with the device on OS X, Linux and Windows is available for download: [EchoMouse.zip](http://inria.github.io/libpointing/old/echomouse/EchoMouse.zip), version 0.9
