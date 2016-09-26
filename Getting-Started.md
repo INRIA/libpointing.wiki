@@ -153,7 +153,7 @@ Mac OS X transfer function which uses the named hard-wired table or the one load
 
 **Note** that, in the current version echomouse-based interpolated transfer function is used, because the original transfer function can not be distributed with GPL license.
 
-![Mac OS X acceleration](http://libpointing.org/img/mac-acceleration.png)
+![Mac OS X acceleration](http://inria.github.io/libpointing/img/mac-acceleration.png)
 
 Possible settings of the acceleration slider:
 
@@ -165,7 +165,7 @@ URI to use it: `windows:?slider=0&epp=true`.
 
 **Note** that, in the current version echomouse-based interpolated transfer function is used, because the original transfer function can not be distributed with GPL license.
 
-![Windows acceleration](http://libpointing.org/img/win-acceleration.png)
+![Windows acceleration](http://inria.github.io/libpointing/img/win-acceleration.png)
 
 `slider` defines the position of the acceleration slider, which can take values from [-5, 5].
 `epp` uses non-linear transfer functions. When it is disabled, linear functions are used.
