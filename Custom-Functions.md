@@ -31,7 +31,7 @@ Composes the functions described in `filename` of URI (`composition:<filename>`)
 
 Sigmoid function, which defines minimum gain corresponding to minimum velocity and maximum gain corresponding to maximum velocity. Example URI: `sigmoid:?gmin=1&v1=0.05&v2=0.2&gmax=6&nosubpix=false`, where `gmin` is minimum gain applied when velocity <= `v1`, `gmax` is maximum gain when velocity >= `v2`. The gain is interpolated between `gmin` and `gmax`, if the input velocity is between `v1` and `v2`.
 
-<img src="http://libpointing.org/img/sigmoid.png" alt="Sigmoid transfer function" width="50%">
+<img src="http://inria.github.io/libpointing/img/sigmoid.png" alt="Sigmoid transfer function" width="50%">
 
 ## Build your custom function
 
