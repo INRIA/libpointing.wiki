@@ -19,7 +19,7 @@ There are a myriad of other examples where there are not enough pixels to provid
 * **N1 < N ≤ N2**: to address all model values with subpixel interaction, a custom transfer function like those described earlier is required;
 * **N > N2**: all model values cannot be addressed with subpixel interaction.
 
-![Four zones of applicability for subpixel and custom transfer functions](http://libpointing.org/img/subpixel-zones.png)
+![Four zones of applicability for subpixel and custom transfer functions](http://inria.github.io/libpointing/img/subpixel-zones.png)
 
 Read more in **Giving a hand to the eyes: leveraging input accuracy for subpixel interaction** by [N. Roussel](http://interaction.lille.inria.fr/~roussel/), [G. Casiez](http://www.lifl.fr/~casiez/), [J. Aceituno](http://p.oin.name) and [D. Vogel](http://www.nonsequitoria.com). <a href="http://dx.doi.org/10.1145/2380116.2380162"><img class="small link" src="http://www.lifl.fr/~casiez/doi.png" style="display:inline; margin:0 0 0 0; padding: 0 0 0 0;"></a><a href="http://interaction.lille.inria.fr/~roussel/publications/2012-UIST-subpixel.pdf"><img class="small link" src="http://www.lifl.fr/~casiez/pdf.png" style="display:inline; margin:0 0 0 0; padding: 0 0 0 0;"></a>
 
