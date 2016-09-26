@@ -135,11 +135,11 @@ It is possible to use libpointing in your browser using almost the same APIs. Yo
 
 You can check out the list of demos once `pointingserver` is installed:
 
-* [Balloons](http://libpointing.org/demos/balloons/) - Simple HTML5 multiplayer game. The number of players depends on the number of mice connected.
-* [Web-demo](http://libpointing.org/demos/web-demo/) - Simple web-example, where you can test multiple mice with different transfer functions.
-* [Pong](http://libpointing.org/demos/pong/) - Single or double player pong.
+* [Balloons](http://inria.github.io/libpointing/demos/balloons/) - Simple HTML5 multiplayer game. The number of players depends on the number of mice connected.
+* [Web-demo](http://inria.github.io/libpointing/demos/web-demo/) - Simple web-example, where you can test multiple mice with different transfer functions.
+* [Pong](http://inria.github.io/libpointing/demos/pong/) - Single or double player pong.
 * [Lagmeter](http://mjolnir.lille.inria.fr/turbotouch/lagmeter/demo/) - Lagmeter to measure the latencies for your mouse.
-* [SubPixel Demo](http://libpointing.org/demos/player/) - SubPixel Player with a custom slider to demonstrate [SubPixel Interaction](https://github.com/INRIA/libpointing/wiki/SubPixel-Interaction).
+* [SubPixel Demo](http://inria.github.io/libpointing/demos/player/) - SubPixel Player with a custom slider to demonstrate [SubPixel Interaction](https://github.com/INRIA/libpointing/wiki/SubPixel-Interaction).
 
 ### Local Pointing Server
 
