@@ -35,7 +35,7 @@ Travis and Appveyor are configured to deploy automatically when a tag is provide
 Appveyor CI will output *.lib*-files onto Github Releases.
 
 ### Linux
-Travis builds and tests the project using `qmake && make check -s`. Then [this script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/linux/create-deb) is used to build deb-package (without qmake). *Packages.gz* and *.deb* files are pushed onto [gh-pages branch](https://github.com/INRIA/libpointing/tree/gh-pages) using [update_site script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/update_site).
+Travis builds and tests the project using `qmake && make check -s`. Then [this script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/linux/create-deb) is used to build a deb-package (without qmake). *Packages.gz* and *.deb* files are pushed onto [gh-pages branch](https://github.com/INRIA/libpointing/tree/gh-pages) using [update_site script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/update_site).
 
 ### Mac OS
 [This script](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/update_brew_port) is used to build libpointing without qmake, to create a tarball and output Release files.
