@@ -25,7 +25,7 @@ Note, if you are using QtCreator, deselect **Shadow build** to avoid linking pro
 
 ## Linux (Ubuntu)
 
-* Add the line `deb http://libpointing.org/distrib debian/` to the `/etc/apt/sources.list`
+* Add the line `deb http://inria.github.io/libpointing/distrib debian/` to the `/etc/apt/sources.list`
 * Run `apt-get update`
 * Run `apt-get install libpointing`
 * Once libpointing is installed, you can directly use it by adding **-lpointing** flag.
