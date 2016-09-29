@@ -22,26 +22,26 @@ Colors | monochrome | 24-bit | 8 388 608 |
 
 Figures 1, 2 and 3 show the resolution, pixel density and size of 2 763 displays listed on [newegg.com](http://www.newegg.com/): 1911 portable displays (tablet PCs, tablets, netbooks and laptops) shown with red dots, and 852 desktop ones (touch screens, LCDs and large displays) shown with blue dots. The queries used to collect this information also returned 237 displays for which we were unable to retrieve the resolution, pixel density or size. A few specific products are also shown on as black squares for comparison. The iMac 27" screen happens to be one of the largest and with the highest pixel density available to the general public for an affordable price. Note that a few higher resolution displays can be found at other retailers for specific applications, e.g. medical diagnostic. But for the most part, current computer screens have a pixel density lower than 150 PPI (pixels per inch) and cannot display more than 2.5 megapixels.
 
-![Resolution and pixel density of the displays](http://libpointing.org/old/resolution/media/displays/nbpix-ppi.png)
+![Resolution and pixel density of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/nbpix-ppi.png)
 
-##### <center>Figure 1 - [Resolution and pixel density of the displays](http://libpointing.org/old/resolution/media/displays/nbpix-ppi.pdf).</center>
+##### <center>Figure 1 - [Resolution and pixel density of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/nbpix-ppi.pdf).</center>
 
-![Size and pixel density of the displays](http://libpointing.org/old/resolution/media/displays/diag-ppi.png)
+![Size and pixel density of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/diag-ppi.png)
 
-##### <center>Figure 2 - [Size and pixel density of the displays](http://libpointing.org/old/resolution/media/displays/diag-ppi.pdf).</center>
+##### <center>Figure 2 - [Size and pixel density of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/diag-ppi.pdf).</center>
 
-![Horizontal and vertical resolution of the displays](http://libpointing.org/old/resolution/media/displays/width-height.png)
+![Horizontal and vertical resolution of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/width-height.png)
 
-##### <center>Figure 3 - [Horizontal and vertical resolution of the displays](http://libpointing.org/old/resolution/media/displays/width-height.pdf).</center>
+##### <center>Figure 3 - [Horizontal and vertical resolution of the displays](http://inria.github.io/libpointing/old/resolution/media/displays/width-height.pdf).</center>
 
 ## Sensitivity of commercial mice
 
 Figure 4 shows the sensitivity of 637 mice listed on [newegg.com](http://www.newegg.com/). For 262 of them (41%), the sensitivity is actually unknown as it is not mentioned on the product sheet. A value of 400 CPI can probably be assumed for those mice. In any case, at least 58% of the mice sold on this particular website have a sensitivity of 800 CPI or more, the highest value being 11 400. Figure 5 shows the sensitivity of the 44 top selling mice and illustrates the current trend for high-sensitivity products.
 
-![Mouse sensitivity](http://libpointing.org/old/resolution/media/mice/sensitivity.png)
+![Mouse sensitivity](http://inria.github.io/libpointing/old/resolution/media/mice/sensitivity.png)
 
-##### <center>Figure 4 - [Mouse sensitivity](http://libpointing.org/old/resolution/media/mice/sensitivity.pdf).</center>
+##### <center>Figure 4 - [Mouse sensitivity](http://inria.github.io/libpointing/old/resolution/media/mice/sensitivity.pdf).</center>
 
-![Sensitivity of top-selling mice](http://libpointing.org/old/resolution/media/mice/sensitivity-topsellers.png)
+![Sensitivity of top-selling mice](http://inria.github.io/libpointing/old/resolution/media/mice/sensitivity-topsellers.png)
 
-##### <center>Figure 5 - [Sensitivity of top-selling mice](http://libpointing.org/old/resolution/media/mice/sensitivity-topsellers.pdf).</center>
+##### <center>Figure 5 - [Sensitivity of top-selling mice](http://inria.github.io/libpointing/old/resolution/media/mice/sensitivity-topsellers.pdf).</center>
