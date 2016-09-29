@@ -48,6 +48,10 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 #### Macports
 [Portfile](https://github.com/INRIA/libpointing/blob/master/building-and-packaging/mac/macports/devel/libpointing/Portfile) is released to Github Releases. What you need to do is to open a [ticket](https://trac.macports.org) and submit it.
 
+## gh-pages
+
+This branch can be used to serve a static web-site. All the data map to the address [inria.github.io/libpointing](http://inria.github.io/libpointing).
+
 ## Documentation
 
 Please use this wiki for documentation. In addition, on each release the [Doxygen](http://inria.github.io/libpointing/doc/) documentation will be updated by Travis CI. [GH-pages branch](https://github.com/INRIA/libpointing/tree/gh-pages) is used to deploy the web-site.
