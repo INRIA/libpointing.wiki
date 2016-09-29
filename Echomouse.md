@@ -82,4 +82,4 @@ Reports are sent to EchoMouse using [HID API](http://www.signal11.us/oss/hidapi/
 Most of the code is adapted from Microchip examples + additional code coming from [Jan Axelson](http://www.lvr.com/hidpage.htm) for feature reports. It is provided as is.
 
 #### Download
-The EchoMouse firmware source code and the source code to communicate with the device on OS X, Linux and Windows is available for download: [EchoMouse.zip](http://inria.github.io/old/EchoMouse.zip), version 0.9
+The EchoMouse firmware source code and the source code to communicate with the device on OS X, Linux and Windows is available for download: [EchoMouse.zip](http://inria.github.io/libpointing/old/EchoMouse.zip), version 0.9
