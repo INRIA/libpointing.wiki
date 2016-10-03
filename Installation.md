@@ -2,11 +2,15 @@ Installation tutorial of libpointing
 
 ## Mac OS X
 
-You can install libpointing easily using **Homebrew** package manager.
+You can install libpointing easily using **Homebrew** or **MacPorts**.
 
 Simply run the following in the terminal:
 
     brew install libpointing
+
+Or with MacPorts:
+
+    sudo port install libpointing
 
 ### Using libpointing
 
