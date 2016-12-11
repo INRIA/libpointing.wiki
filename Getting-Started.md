@@ -78,7 +78,7 @@ PointingDeviceManager *manager = PointingDeviceManager::get();
 for (PointingDescriptorIterator it = manager->begin(); it != manager->end(); it++)
 {
     PointingDeviceDescriptor desc = *it;
-    std::cout << "Device name: " << desc.name << std::endl;
+    std::cout << "Device name: " << desc.vendor << " - " << desc.product << std::endl;
     PointingDevice *device = PointingDevice::create(desc.devURI);
     // Work with device ...
     // ...
