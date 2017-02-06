@@ -81,7 +81,7 @@ Examples can be found [here](https://github.com/INRIA/libpointing/tree/master/po
 ## system
 The `system:` URI uses the current system's transfer function with its current settings.
 
-On Windows `system:?slider=XX&epp=YY` changes the system's transfer function with the slider position defined by `slider` arg; 0 being the default position and is in the range [-5, 5]. `epp` or `enhancePointerPrecision` args [true, false] are optional. Note that the "Pointer Options" tab in "Mouse Properties" won't upate the slider position and check box state until rebooting. The changes are still correctly applied to the mouse pointer.
+On Windows `system:?slider=XX&epp=YY` changes the system's transfer function with the slider position defined by `slider` arg; 0 being the default position and is in the range [-5, 5]. `epp` arg [true, false] defines if enhance pointer precision is enabled. Note that the "Pointer Options" tab in "Mouse Properties" won't upate the slider position and check box state until rebooting. The changes are still correctly applied to the mouse pointer.
 
 On Linux `system:?num=XX&den=YY&thr=ZZ` changes the system's transfer function with the [acceleration value (expressed as a fraction) and the threshold for the system](https://github.com/INRIA/libpointing/blob/master/pointing/transferfunctions/linux/xorgSystemPointerAcceleration.h)
 
