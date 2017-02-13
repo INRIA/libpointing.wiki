@@ -15,10 +15,10 @@ In order to use Java bindings, one needs to include libpointing.jar into the pro
 <img src="http://inria.github.io/libpointing/img/java-external.png" alt="Add external JARs" width="50%">
 <br>
 4. Select libpointing.jar and click Finish
+<br>
 5. Goto Run->Run Configurations, select *Arguments*-tab and write `-Djava.library.path=/path/to/native/pointing/library/` into VM arguments.
 <img src="http://inria.github.io/libpointing/img/java-arguments.png" alt="VM arguments" width="50%">
 <br>
-6. Enjoy
 
 ### Syntax
 
