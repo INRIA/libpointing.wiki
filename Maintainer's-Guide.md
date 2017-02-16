@@ -46,11 +46,14 @@ Normally, Travis CI should build, update version and commit changes to [INRIA/li
 * [INRIA/libpointing-homebrew](https://github.com/INRIA/libpointing-homebrew) is cloned and a new branch named libpointing is created each time and changes (version number and checksum) are committed and pushed to origin/libpointing.
 
 #### Macports
-Download [Portfile](https://trac.macports.org/browser/trunk/dports/devel/libpointing/Portfile) and then create a patch-file as described [here](https://guide.macports.org/#development.patches.portfile). Normally, the **version** number and **checksums** fields should be modified. Checksums of the appropriate .tar.gz ([Github Releases](https://github.com/INRIA/libpointing/releases)) should be written, using the following commands, for example:
+Modify libpointing Portfile in ``/opt/local/var/macports/sources/rsync.macports.org/release/tarballs/ports/devel/libpointing`` and then create a patch-file as described [here](https://guide.macports.org/#development.patches.portfile). Normally, the **version** number and **checksums** fields should be modified. Checksums of the appropriate .tar.gz ([Github Releases](https://github.com/INRIA/libpointing/releases)) should be written, using the following commands, for example:
 ```
 openssl dgst -rmd160 libpointing-mac-1.0.4.tar.gz
 openssl dgst -sha256 libpointing-mac-1.0.4.tar.gz
 ```
+
+Make sure libpointing-mac-XXXX.tar.gz compiles and create a patch-Makefile.diff to fix the makefile if required.
+Manually test your patch before creating a ticket and submitting the new version.
 
 ## gh-pages
 
