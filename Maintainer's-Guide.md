@@ -69,7 +69,7 @@ Please use this wiki for documentation. In addition, on each release the [Doxyge
 In order to release a new version of the npm package [libpointing](https://www.npmjs.com/package/libpointing) one needs to:
 * Login with **libpointing** user with `npm login`.
 * Modify [package.json](https://github.com/INRIA/libpointing/blob/master/bindings/Node/libpointing/package.json).
-* Run `npm publish`.
+* Run `npm publish` in [bindings/Node/libpointing](https://github.com/INRIA/libpointing/tree/master/bindings/Node/libpointing) folder.
 
 This will publish the latest version.
 
