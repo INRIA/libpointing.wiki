@@ -179,6 +179,17 @@ input.setPointingCallback(function(timestamp, dx, dy, buttons) {
 tFunc.setSubPixeling(true).setCardinalitySize(10000, 300);
 ```
 
+If you apply a transfer function, you can still retrieve the raw input (i.e. before the transfer function is applied) by adding two optional parameters when defining the callback function:
+```Javascript
+input.setPointingCallback(function(timestamp, dx, dy, buttons, rawDx, rawDy) {
+	// Here, dx and dy are already values on which the transfer
+	// was applied
+        // And rawDx/rawDy are the values before the transfer
+        // function was applied
+	console.log(timestamp, dx, dy, buttons, rawDx, rawDy);
+});
+```
+
 #### Ready callbacks
 
 Also, since we don't want to block the execution, callback are used more often. When `PointingDevice`, `DisplayDevice`, `TransferFunction` objects are instantiated, the request to create the corresponding object on the server-part is sent. When the properties of the object become available **ready callback** is called. Example:
