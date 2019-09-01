@@ -45,6 +45,8 @@ Using Echomouse we can construct a table containing one-to-one correspondance of
 Here is the code which receives the messages from serial port and sends the command to move the Mouse:
 
 ```C++
+#include <Mouse.h>
+
 int incomingByte = 0;   // for incoming serial data
 
 void setup() {
@@ -75,7 +77,7 @@ Reports are sent to EchoMouse using [HID API](http://www.signal11.us/oss/hidapi/
 
 #### Author
 
-[Géry Casiez](http://www.lifl.fr/~casiez)
+[Géry Casiez](http://cristal.univ-lille.fr/~casiez/)
 
 #### Licence
 
