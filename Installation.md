@@ -8,7 +8,7 @@ Simply run the following in the terminal:
 
     brew install libpointing
 
-Or with MacPorts:
+Or with MacPorts (not up to date):
 
     sudo port install libpointing
 
@@ -22,7 +22,11 @@ In addition, you can find the latest release on [Github releases](https://github
 
 ## Windows
 
-Please find compiled `lib`s [here](https://github.com/INRIA/libpointing/releases).
+Install [Chocolatey](https://chocolatey.org/) and then run `choco install libpointing`
+
+All files will be installed in `C:/Program Files/libpointing`
+
+Please find compiled `libs` [here](https://github.com/INRIA/libpointing/releases).
 To use libpointing you will need to link `hid.lib` (installed with Windows Driver Kit) and `setupapi.lib`.
 
 Note, if you are using QtCreator, deselect **Shadow build** to avoid linking problems.
